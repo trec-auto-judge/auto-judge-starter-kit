@@ -14,3 +14,4 @@ results/
 
 # Fetched evaluation data (fetch_datasets.py); never committed
 /local-data/
+.beads/
